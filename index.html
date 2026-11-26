@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10151d"><meta name="description" content="بررسی اطلاعات عمومی و فنی شماره تلفن">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png">
+<title>AMIR NUMBER BOX</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="mark">N</div><div><b>AMIR <span>NUMBER BOX</span></b><small>PHONE INTELLIGENCE</small></div></div><span class="status"><i></i> آماده</span></header>
+<main>
+<section class="hero"><div class="eyebrow">شماره‌یاب هوشمند</div><h1>اطلاعات شماره را<br><em>بررسی کن.</em></h1><p>تحلیل قالب شماره، کشور و پیش‌شماره؛ بدون ارسال شماره به سرور.</p></section>
+<section class="panel">
+<label for="phone">شماره تلفن</label>
+<div class="field"><span class="prefix">＋</span><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98912xxxxxxxx" aria-label="شماره تلفن"><button id="clear" class="clear" title="پاک کردن">×</button></div>
+<div class="hint">با کد کشور وارد کن؛ مثلاً ۹۸+ برای ایران</div>
+<button id="scan" class="primary">بررسی شماره <span>↗</span></button>
+<div id="error" class="error" role="alert"></div>
+</section>
+<section id="results" class="results hidden">
+<div class="section-title"><span>نتیجه بررسی</span><small id="validity"></small></div>
+<div class="result-grid">
+<article class="tile"><small>کشور / منطقه</small><strong id="country">—</strong></article>
+<article class="tile"><small>کد کشور</small><strong id="calling">—</strong></article>
+<article class="tile"><small>نوع شماره</small><strong id="type">—</strong></article>
+<article class="tile"><small>قالب بین‌المللی</small><strong id="formatted">—</strong></article>
+<article class="tile wide"><small>اپراتور</small><strong id="carrier">قابل تأیید از پیش‌شماره نیست</strong><p>ترابرد شماره ممکن است اپراتور فعلی را تغییر داده باشد.</p></article>
+<article class="tile wide"><small>هویت صاحب خط</small><strong>از روی شماره به‌تنهایی قابل تأیید نیست</strong><p>نام، نام پدر و آشنایان اطلاعات هویتی خصوصی‌اند و این برنامه آن‌ها را استخراج نمی‌کند.</p></article>
+</div>
+<div class="notice"><b>درباره دقت نتایج</b><p>اعتبارسنجی شماره فقط ساختار و اطلاعات طرح شماره‌گذاری را بررسی می‌کند؛ مالکیت یا فعال‌بودن خط را ثابت نمی‌کند.</p></div>
+</section>
+<section class="privacy"><div class="shield">◆</div><div><b>حریم خصوصی در اولویت است</b><p>شماره فقط در همین دستگاه پردازش می‌شود و به جایی ارسال یا ذخیره نمی‌شود.</p></div></section>
+</main>
+<footer>AMIR NUMBER BOX <span>VERSION 1.0</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1.11.20/bundle/libphonenumber-js.min.js"></script>
+<script src="app.js"></script>
+</body></html>
